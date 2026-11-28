@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/*.db
+data/*.log
+data/cache_clima_cajamarca.json
